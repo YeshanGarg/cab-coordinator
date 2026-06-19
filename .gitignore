@@ -32,6 +32,19 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# local agent runtime config
+agents/agent_config.yaml
+agents/*.db
+
+# python (agents)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+agents/.venv/
+.venv/
 
 # vercel
 .vercel
