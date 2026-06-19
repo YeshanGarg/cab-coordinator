@@ -1,0 +1,6 @@
+{
+  "title": "Test Database Migration",
+  "environment": "STAGING",
+  "description": "Running database migration for user schema update",
+  "diff": "--- schema.sql\n+++ schema.sql\n@@ -10,6 +10,7 @@ CREATE TABLE users (\n   email VARCHAR(255) NOT NULL,\n   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n+  verified_email BOOLEAN DEFAULT FALSE,\n   PRIMARY KEY (id)\n );"
+}

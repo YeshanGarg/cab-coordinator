@@ -1,0 +1,21 @@
+cab-coordinator:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
+cab-risk-analyst:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
+cab-impact-analyst:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
+cab-recovery-analyst:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
+cab-red-team-analyst:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
+cab-policy-engine:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
+status-observer:
+  agent_id: your-band-agent-id
+  api_key: your-band-api-key
